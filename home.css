@@ -346,3 +346,6 @@ html:lang(en) body section .store-link small{
  font:inherit;font-size:.53em;line-height:1.1;letter-spacing:0;
  margin-bottom:.2em;text-align:left;margin-left:-.055em;
 }
+/* Shared MuMu wordmark */
+nav strong,nav .brand{font-size:18px;font-weight:700;letter-spacing:normal;color:#4943ab}
+@media(max-width:450px){nav strong,nav .brand{font-size:16px}}
