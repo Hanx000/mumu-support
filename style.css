@@ -63,7 +63,7 @@ nav a:hover{color:var(--accent)}
 @media(max-width:800px) and (orientation:portrait){#lang{padding-left:3.6vw}}
 
 /* Shared MuMu wordmark */
-nav strong,nav .brand{font-size:18px;font-weight:700;letter-spacing:normal;color:#4943ab}
+nav strong,nav .brand{font-size:18px;font-weight:700;letter-spacing:normal;color:#39346f}
 @media(max-width:450px){nav strong,nav .brand{font-size:16px}}
 main > footer{background:none!important;border:none!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 
